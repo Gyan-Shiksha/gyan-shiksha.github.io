@@ -172,3 +172,23 @@
     });
   }
 })();
+
+/* GS_WA_CHANNEL_WIDGET_V1 */
+(function(){
+  function mountGsWhatsAppFloat(){
+    if(!document.body || document.getElementById("gs-wa-float")) return;
+    var st=document.createElement("style");
+    st.textContent="#gs-wa-float{position:fixed;right:18px;bottom:18px;z-index:9999;width:56px;height:56px;border-radius:50%;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,0.28);text-decoration:none;transition:transform 0.2s ease,box-shadow 0.2s ease;}#gs-wa-float:hover{transform:scale(1.08);box-shadow:0 6px 18px rgba(37,211,102,0.45);}@media(max-width:600px){#gs-wa-float{right:14px;bottom:14px;width:52px;height:52px;}}";
+    document.head.appendChild(st);
+    var a=document.createElement("a");
+    a.id="gs-wa-float";
+    a.href="https://whatsapp.com/channel/0029Vb8v8Rb4dTnNlrVrfY1t";
+    a.target="_blank";
+    a.rel="noopener noreferrer";
+    a.title="જ્ઞાન શિક્ષા WhatsApp ચેનલ જોઇન કરો";
+    a.setAttribute("aria-label","જ્ઞાન શિક્ષા WhatsApp ચેનલ જોઇન કરો");
+    a.innerHTML='<svg viewBox="0 0 32 32" width="30" height="30" fill="#ffffff" aria-hidden="true"><path d="M16.04 3C8.86 3 3.04 8.82 3.04 16c0 2.29.6 4.53 1.74 6.5L3 29l6.68-1.75A12.94 12.94 0 0 0 16.04 29c7.18 0 13-5.82 13-13S23.22 3 16.04 3zm0 23.62c-1.94 0-3.84-.52-5.5-1.5l-.39-.23-3.96 1.04 1.06-3.86-.25-.4a10.58 10.58 0 0 1-1.63-5.67c0-5.87 4.78-10.65 10.67-10.65 2.85 0 5.53 1.11 7.54 3.13a10.6 10.6 0 0 1 3.12 7.52c0 5.87-4.78 10.62-10.66 10.62zm5.84-7.97c-.32-.16-1.9-.94-2.2-1.05-.29-.11-.51-.16-.72.16-.21.32-.83 1.05-1.02 1.26-.19.21-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.59-.95-.85-1.59-1.9-1.78-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.11-.21.05-.4-.03-.56-.08-.16-.72-1.74-.99-2.38-.26-.62-.53-.54-.72-.55h-.62c-.21 0-.56.08-.85.4-.29.32-1.12 1.09-1.12 2.66s1.15 3.09 1.31 3.3c.16.21 2.26 3.45 5.47 4.84.76.33 1.36.53 1.82.68.77.24 1.47.21 2.02.13.62-.09 1.9-.78 2.17-1.53.27-.75.27-1.39.19-1.53-.08-.13-.29-.21-.61-.37z"/></svg>';
+    document.body.appendChild(a);
+  }
+  if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",mountGsWhatsAppFloat);}else{mountGsWhatsAppFloat();}
+})();

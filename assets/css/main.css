@@ -433,3 +433,33 @@ body.nav-open{overflow:hidden}
 .article-figure{margin:18px 0 22px;overflow:hidden;border-radius:16px;border:1px solid #d7e5f3;background:#f4f8fd}
 .article-figure img{display:block;width:100%;height:auto;aspect-ratio:900/560;object-fit:cover}
 .article-figure figcaption{padding:9px 14px;color:#49647e;font-size:.88rem}
+
+
+/* GS_JOBS_GUIDE_CSS_START */
+.gs-jobs-guide{max-width:1120px;width:calc(100% - 32px);margin:28px auto 48px;padding:28px 24px;background:#ffffff;border:1px solid #dbe5f0;border-radius:16px;box-shadow:0 4px 18px rgba(15,23,42,0.05);color:#1e293b;box-sizing:border-box;}
+.gs-jobs-guide h2{margin:0 0 10px;font-size:22px;line-height:1.35;color:#0f3d75;}
+.gs-jobs-guide h3{margin:22px 0 10px;font-size:17px;line-height:1.4;color:#0f172a;}
+.gs-jg-intro{margin:0 0 20px;font-size:15px;line-height:1.75;color:#334155;}
+.gs-jg-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-bottom:8px;}
+.gs-jg-card{background:#f8fbff;border:1px solid #dbe5f0;border-radius:12px;padding:16px;}
+.gs-jg-card h3{margin:0 0 8px;font-size:16px;color:#0d5db8;}
+.gs-jg-card p{margin:0;font-size:14px;line-height:1.65;color:#475569;}
+.gs-jg-table-wrap{overflow-x:auto;border:1px solid #dbe5f0;border-radius:12px;margin-bottom:8px;}
+.gs-jg-table{width:100%;border-collapse:collapse;background:#ffffff;font-size:14px;min-width:520px;}
+.gs-jg-table thead tr{background:#eef5ff;color:#0f3d75;}
+.gs-jg-table th,.gs-jg-table td{text-align:left;padding:11px 14px;border-bottom:1px solid #e2e8f0;vertical-align:top;}
+.gs-jg-table tbody tr:last-child td{border-bottom:none;}
+.gs-jg-table td:first-child{font-weight:700;color:#0f172a;white-space:nowrap;}
+.gs-jg-table a{color:#0d5db8;font-weight:600;text-decoration:none;}
+.gs-jg-table a:hover{text-decoration:underline;}
+.gs-jg-list{margin:0 0 22px;padding-left:20px;font-size:14.5px;line-height:1.75;color:#334155;}
+.gs-jg-list li{margin-bottom:6px;}
+.gs-jg-cta{background:#eef5ff;border:1px solid #bfd7f6;border-radius:12px;padding:16px 18px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;}
+.gs-jg-cta-text{font-size:14.5px;line-height:1.6;color:#0f3d75;flex:1;min-width:220px;}
+.gs-jg-btns{display:flex;flex-wrap:wrap;gap:10px;}
+.gs-jg-btn{display:inline-block;background:#0d5db8;color:#ffffff !important;padding:9px 16px;border-radius:9px;text-decoration:none !important;font-weight:600;font-size:14px;}
+.gs-jg-btn:hover{background:#094a94;}
+.gs-jg-btn-out{display:inline-block;background:#ffffff;color:#0d5db8 !important;border:1px solid #0d5db8;padding:8px 15px;border-radius:9px;text-decoration:none !important;font-weight:600;font-size:14px;}
+.gs-jg-btn-out:hover{background:#f0f7ff;}
+@media(max-width:600px){.gs-jobs-guide{padding:20px 16px;}}
+/* GS_JOBS_GUIDE_CSS_END */
